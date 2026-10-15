@@ -1,11 +1,14 @@
 {
-  "latestVersion": "1.4.8",
-  "latestBuild": 12181,
-  "minRequiredVersion": "1.4.6",
-  "minRequiredBuild": 10,
+  "latestVersion": "1.6.0",
+  "latestBuild": 3,
+  "minRequiredVersion": "1.5.0",
+  "minRequiredBuild": 1,
   "critical": false,
   "releaseNotes": [
+    "New AI features ",
+    "UI Improvements",
     "Bug fixes and improvements"
+  
   ],
   "storeUrl": "https://play.google.com/store/apps/details?id=com.kaarya.io"
 }
