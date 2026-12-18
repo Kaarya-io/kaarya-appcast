@@ -1,10 +1,13 @@
 {
-  "latestVersion": "1.4.20",
-  "latestBuild": 45,
+  "latestVersion": "1.10.0",
+  "latestBuild": 56,
   "minRequiredVersion": "1.4.6",
   "minRequiredBuild": 10,
   "critical": false,
   "releaseNotes": [
+    "A refreshed look and fewer pop-up tips",
+    "Providers can add a note to a quote, or withdraw it",
+    "FAQs under Account",
     "Bug fixes and improvements"
   ],
   "storeUrl": "https://apps.apple.com/np/app/kaarya-serivces-at-fingertip/id6752819964"
